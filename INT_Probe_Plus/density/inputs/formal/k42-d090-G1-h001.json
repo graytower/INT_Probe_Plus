@@ -1,0 +1,2742 @@
+{
+  "name": "k42-d090-G1-h001",
+  "k": 42,
+  "density_pct": 90,
+  "suite": "G1",
+  "history_id": 1,
+  "probes": [
+    1323,
+    1324,
+    1325,
+    1326,
+    1327,
+    1328,
+    1329,
+    1330,
+    1331,
+    1332,
+    1333,
+    1334,
+    1335,
+    1336,
+    1337,
+    1338,
+    1339,
+    1340,
+    1341,
+    1342,
+    1343,
+    1344,
+    1345,
+    1346,
+    1347,
+    1348,
+    1349,
+    1350,
+    1351,
+    1352,
+    1353,
+    1354,
+    1355,
+    1356,
+    1357,
+    1358,
+    1359,
+    1360,
+    1361,
+    1362,
+    1363,
+    1364,
+    1365,
+    1366,
+    1368,
+    1369,
+    1370,
+    1371,
+    1372,
+    1373,
+    1374,
+    1375,
+    1376,
+    1377,
+    1378,
+    1380,
+    1381,
+    1382,
+    1383,
+    1384,
+    1385,
+    1386,
+    1387,
+    1389,
+    1391,
+    1392,
+    1393,
+    1394,
+    1396,
+    1397,
+    1398,
+    1399,
+    1400,
+    1401,
+    1402,
+    1403,
+    1404,
+    1405,
+    1406,
+    1407,
+    1408,
+    1409,
+    1410,
+    1411,
+    1412,
+    1413,
+    1414,
+    1415,
+    1416,
+    1417,
+    1418,
+    1419,
+    1420,
+    1421,
+    1422,
+    1423,
+    1424,
+    1425,
+    1426,
+    1427,
+    1428,
+    1429,
+    1430,
+    1431,
+    1432,
+    1433,
+    1434,
+    1435,
+    1437,
+    1438,
+    1439,
+    1440,
+    1441,
+    1442,
+    1443,
+    1444,
+    1445,
+    1446,
+    1449,
+    1450,
+    1451,
+    1452,
+    1453,
+    1454,
+    1455,
+    1456,
+    1457,
+    1458,
+    1459,
+    1460,
+    1461,
+    1462,
+    1464,
+    1465,
+    1466,
+    1467,
+    1468,
+    1469,
+    1470,
+    1471,
+    1472,
+    1473,
+    1474,
+    1475,
+    1476,
+    1477,
+    1478,
+    1479,
+    1480,
+    1481,
+    1482,
+    1483,
+    1484,
+    1486,
+    1489,
+    1490,
+    1491,
+    1492,
+    1493,
+    1494,
+    1495,
+    1496,
+    1497,
+    1498,
+    1499,
+    1500,
+    1502,
+    1503,
+    1504,
+    1505,
+    1506,
+    1507,
+    1508,
+    1509,
+    1511,
+    1512,
+    1513,
+    1514,
+    1515,
+    1516,
+    1517,
+    1518,
+    1519,
+    1520,
+    1521,
+    1522,
+    1523,
+    1524,
+    1525,
+    1526,
+    1527,
+    1528,
+    1529,
+    1530,
+    1531,
+    1532,
+    1533,
+    1534,
+    1535,
+    1536,
+    1537,
+    1538,
+    1539,
+    1540,
+    1541,
+    1542,
+    1543,
+    1544,
+    1545,
+    1546,
+    1547,
+    1548,
+    1549,
+    1550,
+    1551,
+    1552,
+    1553,
+    1554,
+    1556,
+    1557,
+    1558,
+    1559,
+    1560,
+    1562,
+    1563,
+    1564,
+    1565,
+    1566,
+    1567,
+    1568,
+    1570,
+    1572,
+    1573,
+    1574,
+    1575,
+    1576,
+    1577,
+    1578,
+    1579,
+    1581,
+    1582,
+    1583,
+    1584,
+    1585,
+    1586,
+    1587,
+    1588,
+    1589,
+    1590,
+    1591,
+    1592,
+    1593,
+    1594,
+    1595,
+    1596,
+    1600,
+    1601,
+    1603,
+    1604,
+    1605,
+    1606,
+    1607,
+    1608,
+    1610,
+    1611,
+    1612,
+    1613,
+    1614,
+    1615,
+    1617,
+    1618,
+    1619,
+    1620,
+    1621,
+    1622,
+    1623,
+    1624,
+    1625,
+    1626,
+    1627,
+    1628,
+    1629,
+    1630,
+    1631,
+    1632,
+    1633,
+    1634,
+    1635,
+    1636,
+    1637,
+    1638,
+    1639,
+    1640,
+    1641,
+    1642,
+    1645,
+    1646,
+    1648,
+    1649,
+    1651,
+    1652,
+    1653,
+    1654,
+    1655,
+    1656,
+    1657,
+    1658,
+    1659,
+    1660,
+    1661,
+    1662,
+    1663,
+    1664,
+    1665,
+    1667,
+    1668,
+    1669,
+    1670,
+    1671,
+    1672,
+    1673,
+    1674,
+    1676,
+    1677,
+    1678,
+    1679,
+    1680,
+    1681,
+    1682,
+    1683,
+    1684,
+    1685,
+    1687,
+    1688,
+    1689,
+    1690,
+    1691,
+    1692,
+    1693,
+    1694,
+    1695,
+    1696,
+    1697,
+    1698,
+    1699,
+    1700,
+    1701,
+    1702,
+    1703,
+    1704,
+    1705,
+    1706,
+    1707,
+    1708,
+    1709,
+    1710,
+    1711,
+    1712,
+    1713,
+    1714,
+    1716,
+    1717,
+    1718,
+    1719,
+    1720,
+    1721,
+    1722,
+    1723,
+    1724,
+    1725,
+    1726,
+    1727,
+    1728,
+    1729,
+    1730,
+    1731,
+    1732,
+    1733,
+    1734,
+    1735,
+    1736,
+    1737,
+    1738,
+    1740,
+    1741,
+    1742,
+    1743,
+    1744,
+    1745,
+    1746,
+    1747,
+    1749,
+    1750,
+    1751,
+    1752,
+    1753,
+    1754,
+    1755,
+    1757,
+    1758,
+    1759,
+    1761,
+    1762,
+    1763,
+    1767,
+    1768,
+    1769,
+    1770,
+    1771,
+    1772,
+    1773,
+    1774,
+    1777,
+    1778,
+    1779,
+    1780,
+    1782,
+    1783,
+    1784,
+    1785,
+    1786,
+    1787,
+    1788,
+    1789,
+    1790,
+    1791,
+    1792,
+    1793,
+    1794,
+    1796,
+    1798,
+    1799,
+    1800,
+    1801,
+    1802,
+    1803,
+    1804,
+    1805,
+    1806,
+    1807,
+    1808,
+    1809,
+    1810,
+    1811,
+    1812,
+    1813,
+    1814,
+    1815,
+    1817,
+    1818,
+    1819,
+    1821,
+    1822,
+    1823,
+    1824,
+    1825,
+    1826,
+    1827,
+    1828,
+    1829,
+    1830,
+    1831,
+    1832,
+    1834,
+    1835,
+    1836,
+    1837,
+    1839,
+    1841,
+    1843,
+    1846,
+    1847,
+    1848,
+    1849,
+    1850,
+    1851,
+    1852,
+    1853,
+    1854,
+    1855,
+    1856,
+    1857,
+    1858,
+    1859,
+    1860,
+    1861,
+    1863,
+    1864,
+    1865,
+    1866,
+    1867,
+    1868,
+    1869,
+    1871,
+    1872,
+    1873,
+    1876,
+    1877,
+    1878,
+    1879,
+    1880,
+    1881,
+    1882,
+    1883,
+    1884,
+    1885,
+    1886,
+    1887,
+    1888,
+    1889,
+    1890,
+    1891,
+    1892,
+    1893,
+    1894,
+    1895,
+    1896,
+    1897,
+    1898,
+    1899,
+    1901,
+    1902,
+    1904,
+    1905,
+    1906,
+    1907,
+    1908,
+    1909,
+    1910,
+    1911,
+    1912,
+    1913,
+    1914,
+    1915,
+    1916,
+    1917,
+    1918,
+    1919,
+    1921,
+    1922,
+    1923,
+    1924,
+    1925,
+    1926,
+    1927,
+    1928,
+    1929,
+    1930,
+    1931,
+    1932,
+    1933,
+    1934,
+    1935,
+    1936,
+    1938,
+    1939,
+    1940,
+    1941,
+    1942,
+    1943,
+    1944,
+    1946,
+    1947,
+    1948,
+    1949,
+    1951,
+    1952,
+    1953,
+    1954,
+    1955,
+    1956,
+    1957,
+    1958,
+    1959,
+    1960,
+    1961,
+    1962,
+    1963,
+    1964,
+    1965,
+    1966,
+    1967,
+    1968,
+    1969,
+    1970,
+    1971,
+    1972,
+    1973,
+    1974,
+    1975,
+    1976,
+    1977,
+    1978,
+    1979,
+    1980,
+    1981,
+    1982,
+    1983,
+    1984,
+    1985,
+    1987,
+    1988,
+    1989,
+    1990,
+    1991,
+    1992,
+    1993,
+    1994,
+    1996,
+    1997,
+    1998,
+    2000,
+    2001,
+    2002,
+    2003,
+    2005,
+    2006,
+    2007,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2026,
+    2027,
+    2028,
+    2029,
+    2030,
+    2031,
+    2032,
+    2033,
+    2034,
+    2035,
+    2036,
+    2037,
+    2038,
+    2039,
+    2040,
+    2041,
+    2042,
+    2043,
+    2044,
+    2045,
+    2046,
+    2047,
+    2048,
+    2049,
+    2050,
+    2051,
+    2052,
+    2053,
+    2054,
+    2055,
+    2056,
+    2057,
+    2058,
+    2059,
+    2061,
+    2062,
+    2063,
+    2064,
+    2065,
+    2066,
+    2067,
+    2068,
+    2069,
+    2070,
+    2071,
+    2072,
+    2073,
+    2074,
+    2075,
+    2076,
+    2077,
+    2078,
+    2079,
+    2080,
+    2081,
+    2082,
+    2083,
+    2084,
+    2086,
+    2087,
+    2088,
+    2089,
+    2090,
+    2091,
+    2092,
+    2093,
+    2094,
+    2095,
+    2096,
+    2097,
+    2099,
+    2100,
+    2101,
+    2102,
+    2103,
+    2104,
+    2105,
+    2106,
+    2107,
+    2108,
+    2109,
+    2110,
+    2111,
+    2112,
+    2113,
+    2114,
+    2115,
+    2116,
+    2117,
+    2118,
+    2119,
+    2120,
+    2121,
+    2122,
+    2123,
+    2125,
+    2126,
+    2127,
+    2128,
+    2129,
+    2130,
+    2131,
+    2132,
+    2134,
+    2135,
+    2136,
+    2137,
+    2138,
+    2139,
+    2140,
+    2141,
+    2142,
+    2143,
+    2144,
+    2145,
+    2146,
+    2147,
+    2148,
+    2149,
+    2150,
+    2151,
+    2152,
+    2153,
+    2155,
+    2157,
+    2158,
+    2159,
+    2160,
+    2161,
+    2162,
+    2163,
+    2165,
+    2166,
+    2167,
+    2168,
+    2169,
+    2171,
+    2174,
+    2175,
+    2176,
+    2177,
+    2178,
+    2179,
+    2180,
+    2181,
+    2182,
+    2184,
+    2186,
+    2187,
+    2188,
+    2189,
+    2191,
+    2193,
+    2194,
+    2196,
+    2197,
+    2198,
+    2199,
+    2200,
+    2201,
+    2203,
+    2204
+  ],
+  "events": [
+    {
+      "step": 1,
+      "event_type": "failure",
+      "edge_id": 17960,
+      "q": 90,
+      "active_links": 37043,
+      "order": [
+        "warm",
+        "hybrid",
+        "cold",
+        "original"
+      ],
+      "case_id": "k42-d090-G1-h001-s001",
+      "failed_before": [],
+      "failed_after": [
+        17960
+      ],
+      "fail_edges": [
+        17960
+      ],
+      "restore_edges": [],
+      "prefix_hash": "98a1fb8e10d00bb114efcab409fdf7ea184f108df7f9ac1f4e801a2d523e74a4",
+      "input_hash": "58bbce63b5594482c1779ee3ccc62c5f3014fb1c05a49a5111f3ad8746c626df"
+    },
+    {
+      "step": 2,
+      "event_type": "restoration",
+      "edge_id": 17960,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "cold",
+        "warm",
+        "original",
+        "hybrid"
+      ],
+      "case_id": "k42-d090-G1-h001-s002",
+      "failed_before": [
+        17960
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        17960
+      ],
+      "prefix_hash": "58bbce63b5594482c1779ee3ccc62c5f3014fb1c05a49a5111f3ad8746c626df",
+      "input_hash": "8fc80e54e62391d201cd9b9a7e6d645bdf1533428ebda8f7b0966cda4c1db031"
+    },
+    {
+      "step": 3,
+      "event_type": "failure",
+      "edge_id": 20962,
+      "q": 89,
+      "active_links": 37043,
+      "order": [
+        "hybrid",
+        "original",
+        "warm",
+        "cold"
+      ],
+      "case_id": "k42-d090-G1-h001-s003",
+      "failed_before": [],
+      "failed_after": [
+        20962
+      ],
+      "fail_edges": [
+        20962
+      ],
+      "restore_edges": [],
+      "prefix_hash": "8fc80e54e62391d201cd9b9a7e6d645bdf1533428ebda8f7b0966cda4c1db031",
+      "input_hash": "1bf07a18744061d574c916c33871ae2e5b6b2e8b66437c8e1b23d4a09f62908e"
+    },
+    {
+      "step": 4,
+      "event_type": "restoration",
+      "edge_id": 20962,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "warm",
+        "hybrid",
+        "cold",
+        "original"
+      ],
+      "case_id": "k42-d090-G1-h001-s004",
+      "failed_before": [
+        20962
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        20962
+      ],
+      "prefix_hash": "1bf07a18744061d574c916c33871ae2e5b6b2e8b66437c8e1b23d4a09f62908e",
+      "input_hash": "a6c2cbe97eae511804ad816dd671fe8985f3292a2fd67cd434e8ffd63855b23f"
+    },
+    {
+      "step": 5,
+      "event_type": "failure",
+      "edge_id": 34934,
+      "q": 89,
+      "active_links": 37043,
+      "order": [
+        "original",
+        "cold",
+        "hybrid",
+        "warm"
+      ],
+      "case_id": "k42-d090-G1-h001-s005",
+      "failed_before": [],
+      "failed_after": [
+        34934
+      ],
+      "fail_edges": [
+        34934
+      ],
+      "restore_edges": [],
+      "prefix_hash": "a6c2cbe97eae511804ad816dd671fe8985f3292a2fd67cd434e8ffd63855b23f",
+      "input_hash": "41beb2d0b4272857a0bf81a2b60ed10f95b6e44bb20b463b9bccc667072a1af5"
+    },
+    {
+      "step": 6,
+      "event_type": "restoration",
+      "edge_id": 34934,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "original",
+        "cold",
+        "hybrid",
+        "warm"
+      ],
+      "case_id": "k42-d090-G1-h001-s006",
+      "failed_before": [
+        34934
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        34934
+      ],
+      "prefix_hash": "41beb2d0b4272857a0bf81a2b60ed10f95b6e44bb20b463b9bccc667072a1af5",
+      "input_hash": "1a0a58f7bfa3cc04f7ff18a6f8edd6f375c341b243c82799403eac6ead056cda"
+    },
+    {
+      "step": 7,
+      "event_type": "failure",
+      "edge_id": 4548,
+      "q": 90,
+      "active_links": 37043,
+      "order": [
+        "cold",
+        "warm",
+        "original",
+        "hybrid"
+      ],
+      "case_id": "k42-d090-G1-h001-s007",
+      "failed_before": [],
+      "failed_after": [
+        4548
+      ],
+      "fail_edges": [
+        4548
+      ],
+      "restore_edges": [],
+      "prefix_hash": "1a0a58f7bfa3cc04f7ff18a6f8edd6f375c341b243c82799403eac6ead056cda",
+      "input_hash": "f1ac431b54383b3ff7ef1fb53c25d3934668f7e49f89bc341256074284256ff6"
+    },
+    {
+      "step": 8,
+      "event_type": "restoration",
+      "edge_id": 4548,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "hybrid",
+        "original",
+        "warm",
+        "cold"
+      ],
+      "case_id": "k42-d090-G1-h001-s008",
+      "failed_before": [
+        4548
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        4548
+      ],
+      "prefix_hash": "f1ac431b54383b3ff7ef1fb53c25d3934668f7e49f89bc341256074284256ff6",
+      "input_hash": "0fbfb813a42388d6d1575894f65ef7d10cb764f664109174eb9d2dd833e645ca"
+    },
+    {
+      "step": 9,
+      "event_type": "failure",
+      "edge_id": 769,
+      "q": 90,
+      "active_links": 37043,
+      "order": [
+        "warm",
+        "hybrid",
+        "cold",
+        "original"
+      ],
+      "case_id": "k42-d090-G1-h001-s009",
+      "failed_before": [],
+      "failed_after": [
+        769
+      ],
+      "fail_edges": [
+        769
+      ],
+      "restore_edges": [],
+      "prefix_hash": "0fbfb813a42388d6d1575894f65ef7d10cb764f664109174eb9d2dd833e645ca",
+      "input_hash": "d8eab8afc342688c401ea5eab931d09bdb56a7488591b93bb2e7ab54d24aabb8"
+    },
+    {
+      "step": 10,
+      "event_type": "restoration",
+      "edge_id": 769,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "hybrid",
+        "original",
+        "warm",
+        "cold"
+      ],
+      "case_id": "k42-d090-G1-h001-s010",
+      "failed_before": [
+        769
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        769
+      ],
+      "prefix_hash": "d8eab8afc342688c401ea5eab931d09bdb56a7488591b93bb2e7ab54d24aabb8",
+      "input_hash": "5c91ece58b0a0d6f5243096bf64556c6c20ea815758d8f4e246253c8d75d4cc0"
+    },
+    {
+      "step": 11,
+      "event_type": "failure",
+      "edge_id": 13538,
+      "q": 90,
+      "active_links": 37043,
+      "order": [
+        "cold",
+        "warm",
+        "original",
+        "hybrid"
+      ],
+      "case_id": "k42-d090-G1-h001-s011",
+      "failed_before": [],
+      "failed_after": [
+        13538
+      ],
+      "fail_edges": [
+        13538
+      ],
+      "restore_edges": [],
+      "prefix_hash": "5c91ece58b0a0d6f5243096bf64556c6c20ea815758d8f4e246253c8d75d4cc0",
+      "input_hash": "8b29488bc4852bd1bf58b9832a123119f3a268f8f88512bc680eaf7acaba6cb3"
+    },
+    {
+      "step": 12,
+      "event_type": "restoration",
+      "edge_id": 13538,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "original",
+        "cold",
+        "hybrid",
+        "warm"
+      ],
+      "case_id": "k42-d090-G1-h001-s012",
+      "failed_before": [
+        13538
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        13538
+      ],
+      "prefix_hash": "8b29488bc4852bd1bf58b9832a123119f3a268f8f88512bc680eaf7acaba6cb3",
+      "input_hash": "774238d6093a3e7396ca5a3266c20a39de0adbcb472baa3cfb32d00253fa32f4"
+    },
+    {
+      "step": 13,
+      "event_type": "failure",
+      "edge_id": 33055,
+      "q": 89,
+      "active_links": 37043,
+      "order": [
+        "hybrid",
+        "original",
+        "warm",
+        "cold"
+      ],
+      "case_id": "k42-d090-G1-h001-s013",
+      "failed_before": [],
+      "failed_after": [
+        33055
+      ],
+      "fail_edges": [
+        33055
+      ],
+      "restore_edges": [],
+      "prefix_hash": "774238d6093a3e7396ca5a3266c20a39de0adbcb472baa3cfb32d00253fa32f4",
+      "input_hash": "13a3716952098adde4a0a9f1468d30897d09c474682f362c9e840b6250cbf8d9"
+    },
+    {
+      "step": 14,
+      "event_type": "restoration",
+      "edge_id": 33055,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "warm",
+        "hybrid",
+        "cold",
+        "original"
+      ],
+      "case_id": "k42-d090-G1-h001-s014",
+      "failed_before": [
+        33055
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        33055
+      ],
+      "prefix_hash": "13a3716952098adde4a0a9f1468d30897d09c474682f362c9e840b6250cbf8d9",
+      "input_hash": "52ee1a7c2a0f7d12b90a7fdfc6301d237c455b4e828035ca4c5d1959c9dd2217"
+    },
+    {
+      "step": 15,
+      "event_type": "failure",
+      "edge_id": 5623,
+      "q": 90,
+      "active_links": 37043,
+      "order": [
+        "original",
+        "cold",
+        "hybrid",
+        "warm"
+      ],
+      "case_id": "k42-d090-G1-h001-s015",
+      "failed_before": [],
+      "failed_after": [
+        5623
+      ],
+      "fail_edges": [
+        5623
+      ],
+      "restore_edges": [],
+      "prefix_hash": "52ee1a7c2a0f7d12b90a7fdfc6301d237c455b4e828035ca4c5d1959c9dd2217",
+      "input_hash": "83ecf34e071a7ffcd5d2bf7f64ac2330487b968509491583237b8b8faf9b0c31"
+    },
+    {
+      "step": 16,
+      "event_type": "restoration",
+      "edge_id": 5623,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "cold",
+        "warm",
+        "original",
+        "hybrid"
+      ],
+      "case_id": "k42-d090-G1-h001-s016",
+      "failed_before": [
+        5623
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        5623
+      ],
+      "prefix_hash": "83ecf34e071a7ffcd5d2bf7f64ac2330487b968509491583237b8b8faf9b0c31",
+      "input_hash": "20c2c55b118eff3d83b0d40eb7df8c124f094666c10241fdc311256252702f85"
+    },
+    {
+      "step": 17,
+      "event_type": "failure",
+      "edge_id": 30002,
+      "q": 89,
+      "active_links": 37043,
+      "order": [
+        "hybrid",
+        "original",
+        "warm",
+        "cold"
+      ],
+      "case_id": "k42-d090-G1-h001-s017",
+      "failed_before": [],
+      "failed_after": [
+        30002
+      ],
+      "fail_edges": [
+        30002
+      ],
+      "restore_edges": [],
+      "prefix_hash": "20c2c55b118eff3d83b0d40eb7df8c124f094666c10241fdc311256252702f85",
+      "input_hash": "e75d38b7b067d6d1aacffc987c22df68785b040c60966b0339e37623fba642b4"
+    },
+    {
+      "step": 18,
+      "event_type": "restoration",
+      "edge_id": 30002,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "original",
+        "cold",
+        "hybrid",
+        "warm"
+      ],
+      "case_id": "k42-d090-G1-h001-s018",
+      "failed_before": [
+        30002
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        30002
+      ],
+      "prefix_hash": "e75d38b7b067d6d1aacffc987c22df68785b040c60966b0339e37623fba642b4",
+      "input_hash": "76ebf780f3a996376df84a37e6292d1de692ed7fe811892f7b6d2270c19006f7"
+    },
+    {
+      "step": 19,
+      "event_type": "failure",
+      "edge_id": 10427,
+      "q": 90,
+      "active_links": 37043,
+      "order": [
+        "cold",
+        "warm",
+        "original",
+        "hybrid"
+      ],
+      "case_id": "k42-d090-G1-h001-s019",
+      "failed_before": [],
+      "failed_after": [
+        10427
+      ],
+      "fail_edges": [
+        10427
+      ],
+      "restore_edges": [],
+      "prefix_hash": "76ebf780f3a996376df84a37e6292d1de692ed7fe811892f7b6d2270c19006f7",
+      "input_hash": "2d7f957ef6f2a333be9917c3abb9f858d22b7ec8150199d87c28e7e64d0f3e73"
+    },
+    {
+      "step": 20,
+      "event_type": "restoration",
+      "edge_id": 10427,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "warm",
+        "hybrid",
+        "cold",
+        "original"
+      ],
+      "case_id": "k42-d090-G1-h001-s020",
+      "failed_before": [
+        10427
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        10427
+      ],
+      "prefix_hash": "2d7f957ef6f2a333be9917c3abb9f858d22b7ec8150199d87c28e7e64d0f3e73",
+      "input_hash": "3a1bf89d42629a7fb83d76b197acbbe14162479ca75f86657b35a148b4e2055d"
+    },
+    {
+      "step": 21,
+      "event_type": "failure",
+      "edge_id": 13482,
+      "q": 90,
+      "active_links": 37043,
+      "order": [
+        "warm",
+        "hybrid",
+        "cold",
+        "original"
+      ],
+      "case_id": "k42-d090-G1-h001-s021",
+      "failed_before": [],
+      "failed_after": [
+        13482
+      ],
+      "fail_edges": [
+        13482
+      ],
+      "restore_edges": [],
+      "prefix_hash": "3a1bf89d42629a7fb83d76b197acbbe14162479ca75f86657b35a148b4e2055d",
+      "input_hash": "8765fcc15813920688ba4d594158c67309b22a2f3a6f12630b260b7490cd75a5"
+    },
+    {
+      "step": 22,
+      "event_type": "restoration",
+      "edge_id": 13482,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "hybrid",
+        "original",
+        "warm",
+        "cold"
+      ],
+      "case_id": "k42-d090-G1-h001-s022",
+      "failed_before": [
+        13482
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        13482
+      ],
+      "prefix_hash": "8765fcc15813920688ba4d594158c67309b22a2f3a6f12630b260b7490cd75a5",
+      "input_hash": "29cb0c7f369cb2fda34284497e4198f9f04aa969e1dd80a7ec3b8310eeb982bf"
+    },
+    {
+      "step": 23,
+      "event_type": "failure",
+      "edge_id": 14661,
+      "q": 90,
+      "active_links": 37043,
+      "order": [
+        "original",
+        "cold",
+        "hybrid",
+        "warm"
+      ],
+      "case_id": "k42-d090-G1-h001-s023",
+      "failed_before": [],
+      "failed_after": [
+        14661
+      ],
+      "fail_edges": [
+        14661
+      ],
+      "restore_edges": [],
+      "prefix_hash": "29cb0c7f369cb2fda34284497e4198f9f04aa969e1dd80a7ec3b8310eeb982bf",
+      "input_hash": "682ed48802592deec8f32055a92d30a64eeb4ae6e74c6d5e04756f42b10a3e38"
+    },
+    {
+      "step": 24,
+      "event_type": "restoration",
+      "edge_id": 14661,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "cold",
+        "warm",
+        "original",
+        "hybrid"
+      ],
+      "case_id": "k42-d090-G1-h001-s024",
+      "failed_before": [
+        14661
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        14661
+      ],
+      "prefix_hash": "682ed48802592deec8f32055a92d30a64eeb4ae6e74c6d5e04756f42b10a3e38",
+      "input_hash": "968e0d988f7dc5f6d345dfa7efdc3607e5e201a546fa92d5521081b7264deba9"
+    },
+    {
+      "step": 25,
+      "event_type": "failure",
+      "edge_id": 24553,
+      "q": 89,
+      "active_links": 37043,
+      "order": [
+        "warm",
+        "hybrid",
+        "cold",
+        "original"
+      ],
+      "case_id": "k42-d090-G1-h001-s025",
+      "failed_before": [],
+      "failed_after": [
+        24553
+      ],
+      "fail_edges": [
+        24553
+      ],
+      "restore_edges": [],
+      "prefix_hash": "968e0d988f7dc5f6d345dfa7efdc3607e5e201a546fa92d5521081b7264deba9",
+      "input_hash": "9e6c09ca714bbbc609c4c0302c3784a012cbd2ea3879ec19797ba50909bd3a21"
+    },
+    {
+      "step": 26,
+      "event_type": "restoration",
+      "edge_id": 24553,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "cold",
+        "warm",
+        "original",
+        "hybrid"
+      ],
+      "case_id": "k42-d090-G1-h001-s026",
+      "failed_before": [
+        24553
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        24553
+      ],
+      "prefix_hash": "9e6c09ca714bbbc609c4c0302c3784a012cbd2ea3879ec19797ba50909bd3a21",
+      "input_hash": "e82594951eabba95108308cadb947d9b92f81815e61d242a2532e97c8172df20"
+    },
+    {
+      "step": 27,
+      "event_type": "failure",
+      "edge_id": 2664,
+      "q": 90,
+      "active_links": 37043,
+      "order": [
+        "original",
+        "cold",
+        "hybrid",
+        "warm"
+      ],
+      "case_id": "k42-d090-G1-h001-s027",
+      "failed_before": [],
+      "failed_after": [
+        2664
+      ],
+      "fail_edges": [
+        2664
+      ],
+      "restore_edges": [],
+      "prefix_hash": "e82594951eabba95108308cadb947d9b92f81815e61d242a2532e97c8172df20",
+      "input_hash": "19bdd2f1f47c2e2555a8bded33af0dcb3ecf04d6e34f4d6ce51c3798c2c28c02"
+    },
+    {
+      "step": 28,
+      "event_type": "restoration",
+      "edge_id": 2664,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "hybrid",
+        "original",
+        "warm",
+        "cold"
+      ],
+      "case_id": "k42-d090-G1-h001-s028",
+      "failed_before": [
+        2664
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        2664
+      ],
+      "prefix_hash": "19bdd2f1f47c2e2555a8bded33af0dcb3ecf04d6e34f4d6ce51c3798c2c28c02",
+      "input_hash": "9590251c14d4febe7c640b6ad22f6c1cf640a4aaa703997d2b128d2b4de3e663"
+    },
+    {
+      "step": 29,
+      "event_type": "failure",
+      "edge_id": 25052,
+      "q": 89,
+      "active_links": 37043,
+      "order": [
+        "hybrid",
+        "original",
+        "warm",
+        "cold"
+      ],
+      "case_id": "k42-d090-G1-h001-s029",
+      "failed_before": [],
+      "failed_after": [
+        25052
+      ],
+      "fail_edges": [
+        25052
+      ],
+      "restore_edges": [],
+      "prefix_hash": "9590251c14d4febe7c640b6ad22f6c1cf640a4aaa703997d2b128d2b4de3e663",
+      "input_hash": "0f6fdf2be440e3bad55f2b3867bcb1ab014d6d6aee964cb38eb283ea8a6db25c"
+    },
+    {
+      "step": 30,
+      "event_type": "restoration",
+      "edge_id": 25052,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "original",
+        "cold",
+        "hybrid",
+        "warm"
+      ],
+      "case_id": "k42-d090-G1-h001-s030",
+      "failed_before": [
+        25052
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        25052
+      ],
+      "prefix_hash": "0f6fdf2be440e3bad55f2b3867bcb1ab014d6d6aee964cb38eb283ea8a6db25c",
+      "input_hash": "90d02a958fb5417e32a9d0e2b5bcb32bd480df30ea6d42fbb911c8010442a30c"
+    },
+    {
+      "step": 31,
+      "event_type": "failure",
+      "edge_id": 13366,
+      "q": 90,
+      "active_links": 37043,
+      "order": [
+        "cold",
+        "warm",
+        "original",
+        "hybrid"
+      ],
+      "case_id": "k42-d090-G1-h001-s031",
+      "failed_before": [],
+      "failed_after": [
+        13366
+      ],
+      "fail_edges": [
+        13366
+      ],
+      "restore_edges": [],
+      "prefix_hash": "90d02a958fb5417e32a9d0e2b5bcb32bd480df30ea6d42fbb911c8010442a30c",
+      "input_hash": "ee39316d4de0ffb4c0d765ef6a04a355507222da5b2f0a4a2a36215ac3bbaade"
+    },
+    {
+      "step": 32,
+      "event_type": "restoration",
+      "edge_id": 13366,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "warm",
+        "hybrid",
+        "cold",
+        "original"
+      ],
+      "case_id": "k42-d090-G1-h001-s032",
+      "failed_before": [
+        13366
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        13366
+      ],
+      "prefix_hash": "ee39316d4de0ffb4c0d765ef6a04a355507222da5b2f0a4a2a36215ac3bbaade",
+      "input_hash": "7f82df6e06a92832703d2f7a722da617f83c2bacffb4e45d6c76a3ebc49a3076"
+    },
+    {
+      "step": 33,
+      "event_type": "failure",
+      "edge_id": 9219,
+      "q": 90,
+      "active_links": 37043,
+      "order": [
+        "hybrid",
+        "original",
+        "warm",
+        "cold"
+      ],
+      "case_id": "k42-d090-G1-h001-s033",
+      "failed_before": [],
+      "failed_after": [
+        9219
+      ],
+      "fail_edges": [
+        9219
+      ],
+      "restore_edges": [],
+      "prefix_hash": "7f82df6e06a92832703d2f7a722da617f83c2bacffb4e45d6c76a3ebc49a3076",
+      "input_hash": "deb68fc5ee32f297dbc654587f38a4b2a42e1aa379b87193212e7c61576edaf4"
+    },
+    {
+      "step": 34,
+      "event_type": "restoration",
+      "edge_id": 9219,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "cold",
+        "warm",
+        "original",
+        "hybrid"
+      ],
+      "case_id": "k42-d090-G1-h001-s034",
+      "failed_before": [
+        9219
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        9219
+      ],
+      "prefix_hash": "deb68fc5ee32f297dbc654587f38a4b2a42e1aa379b87193212e7c61576edaf4",
+      "input_hash": "3f8caf38c7bf769db7d20cc8eea94f9f21d80c05a9e636a5c305b09c0dd87a8b"
+    },
+    {
+      "step": 35,
+      "event_type": "failure",
+      "edge_id": 24182,
+      "q": 89,
+      "active_links": 37043,
+      "order": [
+        "original",
+        "cold",
+        "hybrid",
+        "warm"
+      ],
+      "case_id": "k42-d090-G1-h001-s035",
+      "failed_before": [],
+      "failed_after": [
+        24182
+      ],
+      "fail_edges": [
+        24182
+      ],
+      "restore_edges": [],
+      "prefix_hash": "3f8caf38c7bf769db7d20cc8eea94f9f21d80c05a9e636a5c305b09c0dd87a8b",
+      "input_hash": "fbe4abec2ad1ea3e1e62a698d3f6b88c8a9d21011893d456279f5789c392f540"
+    },
+    {
+      "step": 36,
+      "event_type": "restoration",
+      "edge_id": 24182,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "original",
+        "cold",
+        "hybrid",
+        "warm"
+      ],
+      "case_id": "k42-d090-G1-h001-s036",
+      "failed_before": [
+        24182
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        24182
+      ],
+      "prefix_hash": "fbe4abec2ad1ea3e1e62a698d3f6b88c8a9d21011893d456279f5789c392f540",
+      "input_hash": "cfdf2d58a3c4ac282cc09932abe07bdb8338d4e1d517e1525213817ebc29d8ad"
+    },
+    {
+      "step": 37,
+      "event_type": "failure",
+      "edge_id": 17294,
+      "q": 90,
+      "active_links": 37043,
+      "order": [
+        "warm",
+        "hybrid",
+        "cold",
+        "original"
+      ],
+      "case_id": "k42-d090-G1-h001-s037",
+      "failed_before": [],
+      "failed_after": [
+        17294
+      ],
+      "fail_edges": [
+        17294
+      ],
+      "restore_edges": [],
+      "prefix_hash": "cfdf2d58a3c4ac282cc09932abe07bdb8338d4e1d517e1525213817ebc29d8ad",
+      "input_hash": "dba7d11a2128f2d3430171660ef2cd9b3fab7d32a1c9960fc096ca85f4914e37"
+    },
+    {
+      "step": 38,
+      "event_type": "restoration",
+      "edge_id": 17294,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "warm",
+        "hybrid",
+        "cold",
+        "original"
+      ],
+      "case_id": "k42-d090-G1-h001-s038",
+      "failed_before": [
+        17294
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        17294
+      ],
+      "prefix_hash": "dba7d11a2128f2d3430171660ef2cd9b3fab7d32a1c9960fc096ca85f4914e37",
+      "input_hash": "64f6b781891f65f5ddbc553220742e1d30debf55f47f476390582bae9eb4c02a"
+    },
+    {
+      "step": 39,
+      "event_type": "failure",
+      "edge_id": 24171,
+      "q": 89,
+      "active_links": 37043,
+      "order": [
+        "cold",
+        "warm",
+        "original",
+        "hybrid"
+      ],
+      "case_id": "k42-d090-G1-h001-s039",
+      "failed_before": [],
+      "failed_after": [
+        24171
+      ],
+      "fail_edges": [
+        24171
+      ],
+      "restore_edges": [],
+      "prefix_hash": "64f6b781891f65f5ddbc553220742e1d30debf55f47f476390582bae9eb4c02a",
+      "input_hash": "33eecd6e705b9e6f9167220bcb3e4a7e0d55f640c59817201b3c81c7679a46ce"
+    },
+    {
+      "step": 40,
+      "event_type": "restoration",
+      "edge_id": 24171,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "hybrid",
+        "original",
+        "warm",
+        "cold"
+      ],
+      "case_id": "k42-d090-G1-h001-s040",
+      "failed_before": [
+        24171
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        24171
+      ],
+      "prefix_hash": "33eecd6e705b9e6f9167220bcb3e4a7e0d55f640c59817201b3c81c7679a46ce",
+      "input_hash": "e2aa7bb3af0abd8c8594ee2a20639bd67415c60810f19b179bd68fda38b49c7e"
+    },
+    {
+      "step": 41,
+      "event_type": "failure",
+      "edge_id": 3084,
+      "q": 90,
+      "active_links": 37043,
+      "order": [
+        "hybrid",
+        "original",
+        "warm",
+        "cold"
+      ],
+      "case_id": "k42-d090-G1-h001-s041",
+      "failed_before": [],
+      "failed_after": [
+        3084
+      ],
+      "fail_edges": [
+        3084
+      ],
+      "restore_edges": [],
+      "prefix_hash": "e2aa7bb3af0abd8c8594ee2a20639bd67415c60810f19b179bd68fda38b49c7e",
+      "input_hash": "a36411bb61f7c9e312d6523723e054ce89ad0764441df5c8c07ee6213defe046"
+    },
+    {
+      "step": 42,
+      "event_type": "restoration",
+      "edge_id": 3084,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "cold",
+        "warm",
+        "original",
+        "hybrid"
+      ],
+      "case_id": "k42-d090-G1-h001-s042",
+      "failed_before": [
+        3084
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        3084
+      ],
+      "prefix_hash": "a36411bb61f7c9e312d6523723e054ce89ad0764441df5c8c07ee6213defe046",
+      "input_hash": "a5bf3af2992590a90c31910f02e3942bc7550db43f495e65f90953640cb85f15"
+    },
+    {
+      "step": 43,
+      "event_type": "failure",
+      "edge_id": 10614,
+      "q": 90,
+      "active_links": 37043,
+      "order": [
+        "cold",
+        "warm",
+        "original",
+        "hybrid"
+      ],
+      "case_id": "k42-d090-G1-h001-s043",
+      "failed_before": [],
+      "failed_after": [
+        10614
+      ],
+      "fail_edges": [
+        10614
+      ],
+      "restore_edges": [],
+      "prefix_hash": "a5bf3af2992590a90c31910f02e3942bc7550db43f495e65f90953640cb85f15",
+      "input_hash": "c88337cd43a266e79bc4cb1240feccd9becfcbeaa3161617952442d66142e8eb"
+    },
+    {
+      "step": 44,
+      "event_type": "restoration",
+      "edge_id": 10614,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "original",
+        "cold",
+        "hybrid",
+        "warm"
+      ],
+      "case_id": "k42-d090-G1-h001-s044",
+      "failed_before": [
+        10614
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        10614
+      ],
+      "prefix_hash": "c88337cd43a266e79bc4cb1240feccd9becfcbeaa3161617952442d66142e8eb",
+      "input_hash": "d92e0bb5876ad05c12a5607284d553c06dc5959b7db8e67c63fd495aa4f559ce"
+    },
+    {
+      "step": 45,
+      "event_type": "failure",
+      "edge_id": 36281,
+      "q": 89,
+      "active_links": 37043,
+      "order": [
+        "original",
+        "cold",
+        "hybrid",
+        "warm"
+      ],
+      "case_id": "k42-d090-G1-h001-s045",
+      "failed_before": [],
+      "failed_after": [
+        36281
+      ],
+      "fail_edges": [
+        36281
+      ],
+      "restore_edges": [],
+      "prefix_hash": "d92e0bb5876ad05c12a5607284d553c06dc5959b7db8e67c63fd495aa4f559ce",
+      "input_hash": "bc67c33303409b0dd69f5dfe3085e15b7b85c692f25b03288e450931cbf873bc"
+    },
+    {
+      "step": 46,
+      "event_type": "restoration",
+      "edge_id": 36281,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "warm",
+        "hybrid",
+        "cold",
+        "original"
+      ],
+      "case_id": "k42-d090-G1-h001-s046",
+      "failed_before": [
+        36281
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        36281
+      ],
+      "prefix_hash": "bc67c33303409b0dd69f5dfe3085e15b7b85c692f25b03288e450931cbf873bc",
+      "input_hash": "724b58a61618a9b308f90779d73ac86cda5e9b9c760660c6cebdee0f40d906ea"
+    },
+    {
+      "step": 47,
+      "event_type": "failure",
+      "edge_id": 3964,
+      "q": 90,
+      "active_links": 37043,
+      "order": [
+        "warm",
+        "hybrid",
+        "cold",
+        "original"
+      ],
+      "case_id": "k42-d090-G1-h001-s047",
+      "failed_before": [],
+      "failed_after": [
+        3964
+      ],
+      "fail_edges": [
+        3964
+      ],
+      "restore_edges": [],
+      "prefix_hash": "724b58a61618a9b308f90779d73ac86cda5e9b9c760660c6cebdee0f40d906ea",
+      "input_hash": "15d6d9efaa00f2897131cb74659f08f9c83576d94f6207a4d24300bdfdcf343c"
+    },
+    {
+      "step": 48,
+      "event_type": "restoration",
+      "edge_id": 3964,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "hybrid",
+        "original",
+        "warm",
+        "cold"
+      ],
+      "case_id": "k42-d090-G1-h001-s048",
+      "failed_before": [
+        3964
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        3964
+      ],
+      "prefix_hash": "15d6d9efaa00f2897131cb74659f08f9c83576d94f6207a4d24300bdfdcf343c",
+      "input_hash": "cae69de45c12e78f8a8280145760c71413bc34dab888f2a45fb01f5a0db5173c"
+    },
+    {
+      "step": 49,
+      "event_type": "failure",
+      "edge_id": 26411,
+      "q": 89,
+      "active_links": 37043,
+      "order": [
+        "original",
+        "cold",
+        "hybrid",
+        "warm"
+      ],
+      "case_id": "k42-d090-G1-h001-s049",
+      "failed_before": [],
+      "failed_after": [
+        26411
+      ],
+      "fail_edges": [
+        26411
+      ],
+      "restore_edges": [],
+      "prefix_hash": "cae69de45c12e78f8a8280145760c71413bc34dab888f2a45fb01f5a0db5173c",
+      "input_hash": "c19923141332f169cf9b26e5856011e03f9f25b189ffe68de5521567cd14e0df"
+    },
+    {
+      "step": 50,
+      "event_type": "restoration",
+      "edge_id": 26411,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "original",
+        "cold",
+        "hybrid",
+        "warm"
+      ],
+      "case_id": "k42-d090-G1-h001-s050",
+      "failed_before": [
+        26411
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        26411
+      ],
+      "prefix_hash": "c19923141332f169cf9b26e5856011e03f9f25b189ffe68de5521567cd14e0df",
+      "input_hash": "78b132230ccffa1602da45a1142daa2384d11d0a90cf58325bea44639d75ce18"
+    },
+    {
+      "step": 51,
+      "event_type": "failure",
+      "edge_id": 6833,
+      "q": 90,
+      "active_links": 37043,
+      "order": [
+        "hybrid",
+        "original",
+        "warm",
+        "cold"
+      ],
+      "case_id": "k42-d090-G1-h001-s051",
+      "failed_before": [],
+      "failed_after": [
+        6833
+      ],
+      "fail_edges": [
+        6833
+      ],
+      "restore_edges": [],
+      "prefix_hash": "78b132230ccffa1602da45a1142daa2384d11d0a90cf58325bea44639d75ce18",
+      "input_hash": "8d69c77bf648e9f19c049bc1ae6965ff6c4af0c35447d87490e516cbaf308acf"
+    },
+    {
+      "step": 52,
+      "event_type": "restoration",
+      "edge_id": 6833,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "cold",
+        "warm",
+        "original",
+        "hybrid"
+      ],
+      "case_id": "k42-d090-G1-h001-s052",
+      "failed_before": [
+        6833
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        6833
+      ],
+      "prefix_hash": "8d69c77bf648e9f19c049bc1ae6965ff6c4af0c35447d87490e516cbaf308acf",
+      "input_hash": "9033b9ccf4d7afa8990c61635f86b7816200bae3adefa959a50c65f50d986dd0"
+    },
+    {
+      "step": 53,
+      "event_type": "failure",
+      "edge_id": 33781,
+      "q": 89,
+      "active_links": 37043,
+      "order": [
+        "warm",
+        "hybrid",
+        "cold",
+        "original"
+      ],
+      "case_id": "k42-d090-G1-h001-s053",
+      "failed_before": [],
+      "failed_after": [
+        33781
+      ],
+      "fail_edges": [
+        33781
+      ],
+      "restore_edges": [],
+      "prefix_hash": "9033b9ccf4d7afa8990c61635f86b7816200bae3adefa959a50c65f50d986dd0",
+      "input_hash": "813e106047f56c1a66a5f427028ee1caaf6c5cba2496993ef8535a399fdb9b70"
+    },
+    {
+      "step": 54,
+      "event_type": "restoration",
+      "edge_id": 33781,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "hybrid",
+        "original",
+        "warm",
+        "cold"
+      ],
+      "case_id": "k42-d090-G1-h001-s054",
+      "failed_before": [
+        33781
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        33781
+      ],
+      "prefix_hash": "813e106047f56c1a66a5f427028ee1caaf6c5cba2496993ef8535a399fdb9b70",
+      "input_hash": "0fa99946ba06dac7e5a4f766418a4576fed51ecd7c931778379e23500d4a547c"
+    },
+    {
+      "step": 55,
+      "event_type": "failure",
+      "edge_id": 23990,
+      "q": 89,
+      "active_links": 37043,
+      "order": [
+        "cold",
+        "warm",
+        "original",
+        "hybrid"
+      ],
+      "case_id": "k42-d090-G1-h001-s055",
+      "failed_before": [],
+      "failed_after": [
+        23990
+      ],
+      "fail_edges": [
+        23990
+      ],
+      "restore_edges": [],
+      "prefix_hash": "0fa99946ba06dac7e5a4f766418a4576fed51ecd7c931778379e23500d4a547c",
+      "input_hash": "128ee8d60f760e5c114f4d32ce6978c181aff3924b42bd1f437556a2e7c7ead6"
+    },
+    {
+      "step": 56,
+      "event_type": "restoration",
+      "edge_id": 23990,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "warm",
+        "hybrid",
+        "cold",
+        "original"
+      ],
+      "case_id": "k42-d090-G1-h001-s056",
+      "failed_before": [
+        23990
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        23990
+      ],
+      "prefix_hash": "128ee8d60f760e5c114f4d32ce6978c181aff3924b42bd1f437556a2e7c7ead6",
+      "input_hash": "ec06721192d460873c98e7c5111ab47475cdaeb7487fdc78c606cc2dff0958fd"
+    },
+    {
+      "step": 57,
+      "event_type": "failure",
+      "edge_id": 35081,
+      "q": 89,
+      "active_links": 37043,
+      "order": [
+        "cold",
+        "warm",
+        "original",
+        "hybrid"
+      ],
+      "case_id": "k42-d090-G1-h001-s057",
+      "failed_before": [],
+      "failed_after": [
+        35081
+      ],
+      "fail_edges": [
+        35081
+      ],
+      "restore_edges": [],
+      "prefix_hash": "ec06721192d460873c98e7c5111ab47475cdaeb7487fdc78c606cc2dff0958fd",
+      "input_hash": "7a010db06d1a74875c084b1330e5775a4778e127dbb1754bd4ee93723c1a1a03"
+    },
+    {
+      "step": 58,
+      "event_type": "restoration",
+      "edge_id": 35081,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "hybrid",
+        "original",
+        "warm",
+        "cold"
+      ],
+      "case_id": "k42-d090-G1-h001-s058",
+      "failed_before": [
+        35081
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        35081
+      ],
+      "prefix_hash": "7a010db06d1a74875c084b1330e5775a4778e127dbb1754bd4ee93723c1a1a03",
+      "input_hash": "19e5b6eb6d8f8ab943aaae60fb0e6262a1cc630ec531a1579c9c6acb4f727b7c"
+    },
+    {
+      "step": 59,
+      "event_type": "failure",
+      "edge_id": 29834,
+      "q": 88,
+      "active_links": 37043,
+      "order": [
+        "hybrid",
+        "original",
+        "warm",
+        "cold"
+      ],
+      "case_id": "k42-d090-G1-h001-s059",
+      "failed_before": [],
+      "failed_after": [
+        29834
+      ],
+      "fail_edges": [
+        29834
+      ],
+      "restore_edges": [],
+      "prefix_hash": "19e5b6eb6d8f8ab943aaae60fb0e6262a1cc630ec531a1579c9c6acb4f727b7c",
+      "input_hash": "8786178e19b51a1ddbe5a24fb08033113a60230802cf7c540a12148c8caf1595"
+    },
+    {
+      "step": 60,
+      "event_type": "restoration",
+      "edge_id": 29834,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "warm",
+        "hybrid",
+        "cold",
+        "original"
+      ],
+      "case_id": "k42-d090-G1-h001-s060",
+      "failed_before": [
+        29834
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        29834
+      ],
+      "prefix_hash": "8786178e19b51a1ddbe5a24fb08033113a60230802cf7c540a12148c8caf1595",
+      "input_hash": "291c2145e6c2b8bf9d7d11c6d2e0a8e58e6a4689152493db7e86adb472a054fa"
+    },
+    {
+      "step": 61,
+      "event_type": "failure",
+      "edge_id": 31721,
+      "q": 89,
+      "active_links": 37043,
+      "order": [
+        "warm",
+        "hybrid",
+        "cold",
+        "original"
+      ],
+      "case_id": "k42-d090-G1-h001-s061",
+      "failed_before": [],
+      "failed_after": [
+        31721
+      ],
+      "fail_edges": [
+        31721
+      ],
+      "restore_edges": [],
+      "prefix_hash": "291c2145e6c2b8bf9d7d11c6d2e0a8e58e6a4689152493db7e86adb472a054fa",
+      "input_hash": "d92d9e5608615e3644ae30b1ebe7081147f4fb2d4ef9c040909c35b1f161ff41"
+    },
+    {
+      "step": 62,
+      "event_type": "restoration",
+      "edge_id": 31721,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "cold",
+        "warm",
+        "original",
+        "hybrid"
+      ],
+      "case_id": "k42-d090-G1-h001-s062",
+      "failed_before": [
+        31721
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        31721
+      ],
+      "prefix_hash": "d92d9e5608615e3644ae30b1ebe7081147f4fb2d4ef9c040909c35b1f161ff41",
+      "input_hash": "8fba7bd7f25013a330470114795351e2f0375f4423237dd67c76be11c3907794"
+    },
+    {
+      "step": 63,
+      "event_type": "failure",
+      "edge_id": 5626,
+      "q": 90,
+      "active_links": 37043,
+      "order": [
+        "original",
+        "cold",
+        "hybrid",
+        "warm"
+      ],
+      "case_id": "k42-d090-G1-h001-s063",
+      "failed_before": [],
+      "failed_after": [
+        5626
+      ],
+      "fail_edges": [
+        5626
+      ],
+      "restore_edges": [],
+      "prefix_hash": "8fba7bd7f25013a330470114795351e2f0375f4423237dd67c76be11c3907794",
+      "input_hash": "d936e5509e1be27ba8430e41e6683dd1119ffe0ece3fe2e44fead7e3ce8c6faa"
+    },
+    {
+      "step": 64,
+      "event_type": "restoration",
+      "edge_id": 5626,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "original",
+        "cold",
+        "hybrid",
+        "warm"
+      ],
+      "case_id": "k42-d090-G1-h001-s064",
+      "failed_before": [
+        5626
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        5626
+      ],
+      "prefix_hash": "d936e5509e1be27ba8430e41e6683dd1119ffe0ece3fe2e44fead7e3ce8c6faa",
+      "input_hash": "bc4c84a002bf092360331ead582f1c955b013272d20ea0c2b34d2a25d8d44c6e"
+    },
+    {
+      "step": 65,
+      "event_type": "failure",
+      "edge_id": 25426,
+      "q": 89,
+      "active_links": 37043,
+      "order": [
+        "warm",
+        "hybrid",
+        "cold",
+        "original"
+      ],
+      "case_id": "k42-d090-G1-h001-s065",
+      "failed_before": [],
+      "failed_after": [
+        25426
+      ],
+      "fail_edges": [
+        25426
+      ],
+      "restore_edges": [],
+      "prefix_hash": "bc4c84a002bf092360331ead582f1c955b013272d20ea0c2b34d2a25d8d44c6e",
+      "input_hash": "75f78eedad3dfe65a214a61eb0b7cea8779fcf921f08c45c337192939c88b08f"
+    },
+    {
+      "step": 66,
+      "event_type": "restoration",
+      "edge_id": 25426,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "cold",
+        "warm",
+        "original",
+        "hybrid"
+      ],
+      "case_id": "k42-d090-G1-h001-s066",
+      "failed_before": [
+        25426
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        25426
+      ],
+      "prefix_hash": "75f78eedad3dfe65a214a61eb0b7cea8779fcf921f08c45c337192939c88b08f",
+      "input_hash": "9dccf035c9e2159c87ca253000b507050371f1b4eec9f5fbdf157a514d10047d"
+    },
+    {
+      "step": 67,
+      "event_type": "failure",
+      "edge_id": 11995,
+      "q": 90,
+      "active_links": 37043,
+      "order": [
+        "original",
+        "cold",
+        "hybrid",
+        "warm"
+      ],
+      "case_id": "k42-d090-G1-h001-s067",
+      "failed_before": [],
+      "failed_after": [
+        11995
+      ],
+      "fail_edges": [
+        11995
+      ],
+      "restore_edges": [],
+      "prefix_hash": "9dccf035c9e2159c87ca253000b507050371f1b4eec9f5fbdf157a514d10047d",
+      "input_hash": "d0906b73b2891f6cc8a668663076d1fc63bc4a6b8fc0814ab6dfe97d13cc36e6"
+    },
+    {
+      "step": 68,
+      "event_type": "restoration",
+      "edge_id": 11995,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "warm",
+        "hybrid",
+        "cold",
+        "original"
+      ],
+      "case_id": "k42-d090-G1-h001-s068",
+      "failed_before": [
+        11995
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        11995
+      ],
+      "prefix_hash": "d0906b73b2891f6cc8a668663076d1fc63bc4a6b8fc0814ab6dfe97d13cc36e6",
+      "input_hash": "84b47c45d6b4e0a873f8afc59684ad88e86941d2b2df49fb9fde56f283624535"
+    },
+    {
+      "step": 69,
+      "event_type": "failure",
+      "edge_id": 6861,
+      "q": 90,
+      "active_links": 37043,
+      "order": [
+        "hybrid",
+        "original",
+        "warm",
+        "cold"
+      ],
+      "case_id": "k42-d090-G1-h001-s069",
+      "failed_before": [],
+      "failed_after": [
+        6861
+      ],
+      "fail_edges": [
+        6861
+      ],
+      "restore_edges": [],
+      "prefix_hash": "84b47c45d6b4e0a873f8afc59684ad88e86941d2b2df49fb9fde56f283624535",
+      "input_hash": "58419af2c30fd1a3b473ff89c1ca60222a8e2f9cf42dce8a733f9875644914ce"
+    },
+    {
+      "step": 70,
+      "event_type": "restoration",
+      "edge_id": 6861,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "original",
+        "cold",
+        "hybrid",
+        "warm"
+      ],
+      "case_id": "k42-d090-G1-h001-s070",
+      "failed_before": [
+        6861
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        6861
+      ],
+      "prefix_hash": "58419af2c30fd1a3b473ff89c1ca60222a8e2f9cf42dce8a733f9875644914ce",
+      "input_hash": "db0cce05dd70ea5dcd9d85b4c2a4efcc1ab575b179c409227f7f43533d909227"
+    },
+    {
+      "step": 71,
+      "event_type": "failure",
+      "edge_id": 33821,
+      "q": 89,
+      "active_links": 37043,
+      "order": [
+        "cold",
+        "warm",
+        "original",
+        "hybrid"
+      ],
+      "case_id": "k42-d090-G1-h001-s071",
+      "failed_before": [],
+      "failed_after": [
+        33821
+      ],
+      "fail_edges": [
+        33821
+      ],
+      "restore_edges": [],
+      "prefix_hash": "db0cce05dd70ea5dcd9d85b4c2a4efcc1ab575b179c409227f7f43533d909227",
+      "input_hash": "7b947bb2d68ee21454bc805b062b89dfc804bc9fc9226fa06a505786c897b401"
+    },
+    {
+      "step": 72,
+      "event_type": "restoration",
+      "edge_id": 33821,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "hybrid",
+        "original",
+        "warm",
+        "cold"
+      ],
+      "case_id": "k42-d090-G1-h001-s072",
+      "failed_before": [
+        33821
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        33821
+      ],
+      "prefix_hash": "7b947bb2d68ee21454bc805b062b89dfc804bc9fc9226fa06a505786c897b401",
+      "input_hash": "d99ceaec7685161248a931793f59ec6fc7f3ea524e2c984cae130a0cb658cb08"
+    },
+    {
+      "step": 73,
+      "event_type": "failure",
+      "edge_id": 3079,
+      "q": 90,
+      "active_links": 37043,
+      "order": [
+        "cold",
+        "warm",
+        "original",
+        "hybrid"
+      ],
+      "case_id": "k42-d090-G1-h001-s073",
+      "failed_before": [],
+      "failed_after": [
+        3079
+      ],
+      "fail_edges": [
+        3079
+      ],
+      "restore_edges": [],
+      "prefix_hash": "d99ceaec7685161248a931793f59ec6fc7f3ea524e2c984cae130a0cb658cb08",
+      "input_hash": "0b46747c4e2a43c5280a084ea71a8386ebc7f5b4790b17285646cde157cf7504"
+    },
+    {
+      "step": 74,
+      "event_type": "restoration",
+      "edge_id": 3079,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "cold",
+        "warm",
+        "original",
+        "hybrid"
+      ],
+      "case_id": "k42-d090-G1-h001-s074",
+      "failed_before": [
+        3079
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        3079
+      ],
+      "prefix_hash": "0b46747c4e2a43c5280a084ea71a8386ebc7f5b4790b17285646cde157cf7504",
+      "input_hash": "e5f398806c96c65c55ccf84b5a0d7d4e45dafa55369136c4cd6e2a499cba0f7e"
+    },
+    {
+      "step": 75,
+      "event_type": "failure",
+      "edge_id": 29384,
+      "q": 89,
+      "active_links": 37043,
+      "order": [
+        "hybrid",
+        "original",
+        "warm",
+        "cold"
+      ],
+      "case_id": "k42-d090-G1-h001-s075",
+      "failed_before": [],
+      "failed_after": [
+        29384
+      ],
+      "fail_edges": [
+        29384
+      ],
+      "restore_edges": [],
+      "prefix_hash": "e5f398806c96c65c55ccf84b5a0d7d4e45dafa55369136c4cd6e2a499cba0f7e",
+      "input_hash": "2a92af0675d322c391e0c2f7dc88fe288d80da1f213c4f74699348a1bfeaa322"
+    },
+    {
+      "step": 76,
+      "event_type": "restoration",
+      "edge_id": 29384,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "warm",
+        "hybrid",
+        "cold",
+        "original"
+      ],
+      "case_id": "k42-d090-G1-h001-s076",
+      "failed_before": [
+        29384
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        29384
+      ],
+      "prefix_hash": "2a92af0675d322c391e0c2f7dc88fe288d80da1f213c4f74699348a1bfeaa322",
+      "input_hash": "a30bb46d6f5bae09f319efe4df71b88eaf343d72a42c8cecca1f09491a05f345"
+    },
+    {
+      "step": 77,
+      "event_type": "failure",
+      "edge_id": 22071,
+      "q": 89,
+      "active_links": 37043,
+      "order": [
+        "warm",
+        "hybrid",
+        "cold",
+        "original"
+      ],
+      "case_id": "k42-d090-G1-h001-s077",
+      "failed_before": [],
+      "failed_after": [
+        22071
+      ],
+      "fail_edges": [
+        22071
+      ],
+      "restore_edges": [],
+      "prefix_hash": "a30bb46d6f5bae09f319efe4df71b88eaf343d72a42c8cecca1f09491a05f345",
+      "input_hash": "703155693c5577dc18298957620c9dae6e1a2b296126b7477b7d8e172a27afb7"
+    },
+    {
+      "step": 78,
+      "event_type": "restoration",
+      "edge_id": 22071,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "original",
+        "cold",
+        "hybrid",
+        "warm"
+      ],
+      "case_id": "k42-d090-G1-h001-s078",
+      "failed_before": [
+        22071
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        22071
+      ],
+      "prefix_hash": "703155693c5577dc18298957620c9dae6e1a2b296126b7477b7d8e172a27afb7",
+      "input_hash": "1d9a560d6941efb88303964ec93ebd27e50e061454a8fd9ffb76bcf5e13b16ee"
+    },
+    {
+      "step": 79,
+      "event_type": "failure",
+      "edge_id": 23642,
+      "q": 88,
+      "active_links": 37043,
+      "order": [
+        "original",
+        "cold",
+        "hybrid",
+        "warm"
+      ],
+      "case_id": "k42-d090-G1-h001-s079",
+      "failed_before": [],
+      "failed_after": [
+        23642
+      ],
+      "fail_edges": [
+        23642
+      ],
+      "restore_edges": [],
+      "prefix_hash": "1d9a560d6941efb88303964ec93ebd27e50e061454a8fd9ffb76bcf5e13b16ee",
+      "input_hash": "d4ea3aada2db15e3175bfe4a00b0de60b8fa4ef7e61aea698d89b3ebc2a2323c"
+    },
+    {
+      "step": 80,
+      "event_type": "restoration",
+      "edge_id": 23642,
+      "q": 88,
+      "active_links": 37044,
+      "order": [
+        "hybrid",
+        "original",
+        "warm",
+        "cold"
+      ],
+      "case_id": "k42-d090-G1-h001-s080",
+      "failed_before": [
+        23642
+      ],
+      "failed_after": [],
+      "fail_edges": [],
+      "restore_edges": [
+        23642
+      ],
+      "prefix_hash": "d4ea3aada2db15e3175bfe4a00b0de60b8fa4ef7e61aea698d89b3ebc2a2323c",
+      "input_hash": "05b0fa9e71678de87d389de8c820b33df58e98a9475776bb245baefea52f385f"
+    }
+  ],
+  "initialization_order": [
+    "cold",
+    "warm",
+    "original",
+    "hybrid"
+  ],
+  "close_order": [
+    "cold",
+    "warm",
+    "original",
+    "hybrid"
+  ],
+  "trajectory_id": "42-G1-1",
+  "actual_density": 0.9002267573696145,
+  "graph_hash": "c61df2018770dc0902a249204d0e545c17fb8aa4579b84c8d1661540a970cfc6",
+  "probe_hash": "0270af667a40bc2096dd3095670e57fb1c4e6560a5c19690da55532f2d01f738",
+  "input_hash": "98a1fb8e10d00bb114efcab409fdf7ea184f108df7f9ac1f4e801a2d523e74a4"
+}
