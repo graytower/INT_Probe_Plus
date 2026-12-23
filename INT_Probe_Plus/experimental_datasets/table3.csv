@@ -1,0 +1,5 @@
+k,density_pct,suite,without_fallback_events,without_fallback_cold_ms,without_fallback_hybrid_ms,with_fallback_events,with_fallback_cold_ms,with_fallback_hybrid_ms
+30,50,G1,263,27.1,14.1,377,27.9,61.8
+30,50,G4,292,26.7,14.9,348,29.0,61.9
+42,50,G1,531,352.9,98.3,109,356.7,570.4
+42,50,G4,501,365.2,100.6,139,372.4,589.7
