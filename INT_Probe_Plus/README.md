@@ -10,7 +10,7 @@ To address this limitation, we propose INT-probe+, an incremental replanning alg
 
 For a connected, undirected network with unit link costs and a nonempty set of probe sites, INT-probe+ preserves the minimum total path length. The probing paths and their endpoint pairings may change even though the probe sites remain fixed.
 
-This repository accompanies our paper *In-Band Network-Wide Telemetry with Stationary Probes: Optimal Path Planning and Incremental Replanning*. It contains the controller code, input histories, and [measurements](experimental_datasets/) for the incremental replanning experiments in Figs. 21–23 and Table II and III.
+This repository accompanies our paper *In-Band Network-Wide Telemetry with Stationary Probes: Optimal Path Planning and Incremental Replanning*. It contains the controller code, input histories, and [measurements](experimental_datasets/) for the incremental replanning experiments in Figs. 21–23 and Tables II-III.
 
 ## Path planning algorithms
 
@@ -44,7 +44,7 @@ The advantage of incremental replanning depends on probe density. As more ToR sw
 
 ### Data for the figures and table
 
-You can inspect the [four CSV files](experimental_datasets/) without building the solvers. The size and density experiments use different histories and time budgets even at the common 42-pod, 50% setting.
+You can inspect the [five CSV files](experimental_datasets/) without building the solvers. The size and density experiments use different histories and time budgets even at the common 42-pod, 50% setting.
 
 | File | Rows | Measurements |
 |---|---:|---|
@@ -54,7 +54,7 @@ You can inspect the [four CSV files](experimental_datasets/) without building th
 | [table2.csv](experimental_datasets/table2.csv) | 4 | Mean history time in seconds for each method and the number of `hybrid` fallbacks across 640 events. |
 | [table3.csv](experimental_datasets/table3.csv) | 4 | Mean service times (ms) for `cold` and `hybrid`, with event counts for each fallback group. |
 
-In all four files, `k` is the number of pods, `density_pct` is the nominal percentage of ToR switches with probes, and `suite` identifies the failure regime (G1 or G4).
+In all five files, `k` is the number of pods, `density_pct` is the nominal percentage of ToR switches with probes, and `suite` identifies the failure regime (G1 or G4).
 
 - **Figs. 21 and 23.** Plot `mean_ms` for each `policy_key` with `mean_low_ms` and `mean_high_ms` as the error bar endpoints. Each point summarizes 640 events. The intervals use 2,000 paired bootstrap resamples of eight complete histories.
 - **Fig. 22.** For each method and regime, divide the number of service times strictly greater than a threshold `t` by 640 to obtain the plotted fraction. P95 is the 608th value in ascending order. Events are indexed by `history_id` (0–7) and `step` (1–80).
